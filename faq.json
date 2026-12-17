@@ -1,0 +1,10 @@
+[
+  {
+    "questions": ["salom", "assalomu alaykum"],
+    "answer": "Salom! Savolingizni yozing."
+  },
+  {
+    "questions": ["rahmat", "katta rahmat"],
+    "answer": "Arzimaydi!"
+  }
+]
