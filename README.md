@@ -1,4 +1,4 @@
-# Telegram savol-javob boti (AI ishlatmaydi)
+# Temurbek
 
 Bot javoblarni internetdagi AI xizmatiga yubormaydi. Javoblar `faq.json` faylidagi tayyor savollardan topiladi. Savol matni katta-kichik harf va tinish belgilaridan qat’i nazar moslashtiriladi; yangi javoblarni shu faylga qo‘shing.
 
